@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bèo Quán - Vietnamese Restaurant Menu</title>
+
+    <!-- Google Fonts -->
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800;900&display=swap">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo" id="restaurant-name">Bèo Quán</div>
+
+            <div class="language-switcher">
+                <div class="lang-item active" data-lang="vi"><span class="lang-flag">🇻🇳</span>VI</div>
+                <div class="lang-item" data-lang="en"><span class="lang-flag">🇺🇸</span>EN</div>
+                <div class="lang-item" data-lang="ko"><span class="lang-flag">🇰🇷</span>KR</div>
+                <div class="lang-item" data-lang="zh"><span class="lang-flag">🇨🇳</span>CN</div>
+            </div>
+            <button class="lang-button" id="openLangModal">🌐</button>
+        </div>
+    </header>
+
+    <!-- Welcome -->
+    <section class="welcome-section">
+        <h1 class="welcome-title" id="welcome-message"></h1>
+        <p class="welcome-subtitle" id="tagline"></p>
+    </section>
+
+    <!-- Main -->
+    <main class="main-content">
+        <!-- Categories -->
+        <section class="category-section">
+            <h2 class="category-title" id="category-title"></h2>
+
+            <div class="category-slider" id="categorySlider"></div>
+
+        </section>
+
+        <!-- Menu Grid -->
+        <section class="menu-grid" id="menuGrid"></section>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">×</button>
+            <div class="modal-image" id="modalImage"></div>
+
+            <div class="modal-body">
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <p class="modal-description" id="modalDescription"></p>
+                <div class="modal-price" id="modalPrice"></div>
+                <div class="modal-status" id="modalStatus"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="lang-modal-overlay" id="langModal">
+    <div class="lang-modal-content">
+        <h3 class="lang-modal-title">Chọn ngôn ngữ</h3>
+
+        <div class="lang-option" data-lang="vi">🇻🇳 Tiếng Việt</div>
+        <div class="lang-option" data-lang="en">🇺🇸 English</div>
+        <div class="lang-option" data-lang="ko">🇰🇷 한국어</div>
+        <div class="lang-option" data-lang="zh">🇨🇳 中文</div>
+
+        <button class="close-lang-modal" id="closeLangModal">Đóng</button>
+    </div>
+</div>
+
+
+    <footer style="background: #2D3748; color: #F7FAFC; padding: 40px 20px; text-align: center; margin-top: 60px;">
+    <div style="max-width: 1200px; margin: 0 auto;">
+        <p style="margin-bottom: 8px;">Ngân Cầu, Yên Phong, Bắc Ninh, Việt Nam</p>
+        <p style="margin-bottom: 8px;">Điện thoại đặt hàng: <a href="tel:0862895388" style="color: #667eea; text-decoration: none;">0862 895 388</a></p>
+        <p style="font-size: 14px; opacity: 0.7;">&copy; 2025 Bèo Quán. All rights reserved.</p>
+    </div>
+</footer>
+
+
+    <!-- JS -->
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>
